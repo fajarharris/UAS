@@ -30,7 +30,7 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(logger);
 
-app.use(express.static(path.join(__dirname, '..', 'frontend', 'public')));
+app.use(express.static(path.join(__dirname,'views')));
 
 app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
